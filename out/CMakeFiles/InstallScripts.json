@@ -1,0 +1,10 @@
+{
+	"InstallScripts" : 
+	[
+		"/home/p/Source/OpenGL-Course/out/cmake_install.cmake",
+		"/home/p/Source/OpenGL-Course/out/external/glfw-3.4/cmake_install.cmake",
+		"/home/p/Source/OpenGL-Course/out/external/glfw-3.4/src/cmake_install.cmake",
+		"/home/p/Source/OpenGL-Course/out/external/glfw-3.4/docs/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

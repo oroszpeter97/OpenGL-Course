@@ -1,0 +1,1 @@
+/usr/sbin/c++ -Wl,--dependency-file=CMakeFiles/opengl-course.dir/link.d "CMakeFiles/opengl-course.dir/src/main.cpp.o" "CMakeFiles/opengl-course.dir/src/glad.c.o" -o opengl-course  external/glfw-3.4/src/libglfw3.a /usr/lib/libGL.so /usr/lib/librt.a -lm -ldl
